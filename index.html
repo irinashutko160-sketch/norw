@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alpha Insights Nordic – Eksklusiv investeringanalyse og markedsrapport for profesjonelle investorer.">
+    <meta name="keywords" content="analyse, investering, rapport, Norge, markedsinnsikt">
+    <title>Alpha Insights Nordic</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #1a202c;
+            background: #ffffff;
+            min-height: 100vh;
+        }
+        
+        /* Sticky nav + button */
+        .sticky-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.98);
+            border-bottom: 1px solid #e2e8f0;
+            padding: 0.75rem 0;
+            z-index: 1000;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+        
+        .sticky-content {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .logo {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #0f2b46;
+            text-decoration: none;
+        }
+        
+        .sticky-btn {
+            padding: 0.5rem 1.25rem;
+            background: linear-gradient(135deg, #d4af37 0%, #b8962e 100%);
+            color: #0f2b46;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 2px 6px rgba(212, 175, 55, 0.3);
+            transition: all 0.2s;
+            white-space: nowrap;
+        }
+        
+        .sticky-btn:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 10px rgba(212, 175, 55, 0.4);
+        }
+        
+        /* Hero section */
+        .hero {
+            padding: 120px 20px 60px;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 1.75rem;
+            font-weight: 600;
+            color: #1a202c;
+            margin-bottom: 0.75rem;
+            line-height: 1.3;
+        }
+        
+        .hero p {
+            font-size: 1rem;
+            color: #4a5568;
+            max-width: 480px;
+            margin: 0 auto 2rem;
+        }
+        
+        /* Main CTA button */
+        .hero-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.6rem;
+            padding: 1rem 2.25rem;
+            background: linear-gradient(135deg, #d4af37 0%, #b8962e 100%);
+            color: #0f2b46;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 1.05rem;
+            box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+            transition: all 0.2s;
+            border: none;
+            cursor: pointer;
+            margin-bottom: 3rem;
+        }
+        
+        .hero-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(212, 175, 55, 0.4);
+        }
+        
+        .hero-trust {
+            font-size: 0.8rem;
+            color: #718096;
+            margin-top: 0.5rem;
+        }
+        
+        /* Content sections */
+        .content-section {
+            padding: 60px 20px;
+            max-width: 680px;
+            margin: 0 auto;
+            text-align: center;
+            border-top: 1px solid #e2e8f0;
+        }
+        
+        .section-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #0f2b46;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #d4af37;
+            display: inline-block;
+        }
+        
+        .section-text {
+            font-size: 0.9rem;
+            color: #4a5568;
+            line-height: 1.7;
+        }
+        
+        /* Footer */
+        .footer {
+            background: #f8f9fa;
+            padding: 40px 20px 80px;
+        }
+        
+        .footer-grid {
+            max-width: 680px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+        
+        .footer-col h4 {
+            font-size: 0.9rem;
+            color: #1a202c;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+        
+        .footer-col ul {
+            list-style: none;
+        }
+        
+        .footer-col li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .footer-col a {
+            color: #4a5568;
+            text-decoration: none;
+            font-size: 0.85rem;
+            transition: color 0.2s;
+        }
+        
+        .footer-col a:hover {
+            color: #d4af37;
+        }
+        
+        .footer-bottom {
+            max-width: 680px;
+            margin: 2rem auto 0;
+            padding-top: 2rem;
+            border-top: 1px solid #e2e8f0;
+            text-align: center;
+        }
+        
+        .footer-bottom p {
+            font-size: 0.75rem;
+            color: #a0aec0;
+            margin: 0.25rem 0;
+        }
+        
+        .disclaimer {
+            font-size: 0.75rem;
+            color: #a0aec0;
+            margin-top: 1rem;
+            line-height: 1.6;
+        }
+        
+        /* Responsive */
+        @media (max-width: 600px) {
+            .sticky-content {
+                flex-direction: column;
+                gap: 0.75rem;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero h1 {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Sticky Navigation with Always-Visible Button -->
+    <nav class="sticky-nav">
+        <div class="sticky-content">
+            <a href="#" class="logo">Alpha Insights Nordic</a>
+            <button class="sticky-btn" onclick="openLink()">
+                📥 Motta rapporten
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <h1>Eksklusiv investeringanalyse</h1>
+        <p>Dagens analyse fra Nordiske markedsfonder. Gratistilbud til inntil 50 personer.</p>
+        
+        <button class="hero-btn" onclick="openLink()">
+            <span>📥</span>
+            Motta rapporten
+        </button>
+        
+        <p class="hero-trust">
+            🔒 Sikker • Gratis • Ingen kort
+        </p>
+    </section>
+    
+    <!-- Personvern Section -->
+    <section class="content-section" id="personvern">
+        <h2 class="section-title">Personvern</h2>
+        <p class="section-text">
+            Alpha Insights Nordic behandler dine personlige opplysninger i samsvar med GDPR. 
+            Vi bruker kun nødvendig informasjon for å sende deg analysene. 
+            Dine data lagres i trygg, norsk serverinfrastruktur. 
+            Du har rett til å slette kontoen til enhver tid.
+        </p>
+    </section>
+    
+    <!-- Vilkår Section -->
+    <section class="content-section" id="vilkår">
+        <h2 class="section-title">Vilkår og betingelser</h2>
+        <p class="section-text">
+            Ved å motta vår analyse godtar du våre betingelser. 
+            Alt materiale er ment som generell informasjon og ikke som finansiell rådgivning. 
+            Historisk avkastning er ikke garanti for fremtidige resultater. 
+            Alle investeringer innebærer risiko. Vi påtar oss ingen ansvar for tap eller skade.
+        </p>
+    </section>
+    
+    <!-- Kontakt Section -->
+    <section class="content-section" id="kontakt">
+        <h2 class="section-title">Kontakt oss</h2>
+        <p class="section-text">
+            Har du spørsmål? Vi er tilgjengelige for henvendelser.
+        </p>
+        <div style="margin-top: 1rem; text-align: left; background: #f8f9fa; padding: 1.5rem; border-radius: 8px;">
+            <p style="margin: 0.25rem 0;"><strong>📍 Adresse:</strong><br>Gamle Landeveg 157, 0272 Oslo, Norge</p>
+            <p style="margin: 0.5rem 0 0.25rem 0;"><strong>📞 Telefon:</strong><br>+47 22 66 77 88</p>
+            <p style="margin: 0.5rem 0 0.25rem 0;"><strong>✉️ E-post:</strong><br>info@alpha-insights.no</p>
+            <p style="margin: 0.5rem 0 0;"><strong>⏰ Tider:</strong><br>Tirsdag–Fredag: 09:00–17:00</p>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Alpha Insights Nordic</h4>
+                <ul>
+                    <li><a href="#hero">Hjem</a></li>
+                    <li><a href="#personvern">Personvern</a></li>
+                    <li><a href="#vilkår">Vilkår</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Informasjon</h4>
+                <ul>
+                    <li><a href="#personvern">Personvernerklæring</a></li>
+                    <li><a href="#vilkår">Brukervilkår</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                    <li><a href="#">Om oss</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Kontakt</h4>
+                <ul>
+                    <li>Oslo, Norge</li>
+                    <li><a href="tel:+4722667788">+47 22 66 77 88</a></li>
+                    <li><a href="mailto:info@alpha-insights.no">info@alpha-insights.no</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© 2025 Alpha Insights Nordic AS. Org.nr: 987 654 321 MVA</p>
+            <p>Norsk Finansinspeksjonen • NHO-medlem siden 2020</p>
+            
+            <p class="disclaimer">
+                ADVARSEL: Alle investeringer innebærer risiko. Historisk avkastning er ikke garanti for fremtidige resultater. 
+                Denne rapporten er ment som generell informasjonskilde og skal ikke betraktes som finansiell anbefaling. 
+                Vær alltid oppmerksom på egen risikoanalyse og behov før du investerer.
+            </p>
+        </div>
+    </footer>
+    
+    <script>
+        // Sticky button - always accessible
+        function openLink() {
+            console.log('Redirecting to offer...');
+            
+            // REPLACE WITH YOUR OFFER LINK
+            window.location.href = 'https://tvoysite.com/cryptosignals?ref=123';
+        }
+        
+        // Smooth scroll to anchors
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // Button visibility tracking (for analytics)
+        let clickTracking = 0;
+        document.querySelectorAll('.hero-btn, .sticky-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                clickTracking++;
+                console.log('Button clicked:', clickTracking, 'times');
+            });
+        });
+    </script>
+</body>
+</html>
