@@ -3,9 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Alpha Insights Nordic – Eksklusiv investeringanalyse og markedsrapport for profesjonelle investorer.">
-    <meta name="keywords" content="analyse, investering, rapport, Norge, markedsinnsikt">
-    <title>Alpha Insights Nordic</title>
+    <meta name="description" content="Alpha Insights Nordic AS – Profesjonell markedsanalyse og investeringstjenester for norske selskap. NHO-medlem.">
+    <meta name="keywords" content="analyse, investering, markedsrapport, Norge, business intelligence, finansanalyse">
+    <meta name="author" content="Alpha Insights Nordic AS">
+    <meta name="robots" content="index, follow">
+    <title>Alpha Insights Nordic AS – Profesjonell markedsanalyse</title>
+    
+    <link rel="canonical" href="https://irinashutko160-sketch.github.io/norw/">
     
     <style>
         * {
@@ -16,161 +20,498 @@
         
         html {
             scroll-behavior: smooth;
+            scroll-padding-top: 80px;
         }
         
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
             line-height: 1.6;
             color: #1a202c;
             background: #ffffff;
-            min-height: 100vh;
         }
         
-        /* Sticky nav + button */
-        .sticky-nav {
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
+        /* Header */
+        header {
             background: rgba(255, 255, 255, 0.98);
             border-bottom: 1px solid #e2e8f0;
-            padding: 0.75rem 0;
+            padding: 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
             z-index: 1000;
             box-shadow: 0 1px 3px rgba(0,0,0,0.05);
         }
         
-        .sticky-content {
-            max-width: 680px;
+        .header-top {
+            background: #0f2b46;
+            color: #a0aec0;
+            font-size: 0.8rem;
+            padding: 0.35rem 0;
+            text-align: center;
+        }
+        
+        .header-main {
+            max-width: 1200px;
             margin: 0 auto;
             padding: 0 20px;
             display: flex;
-            align-items: center;
             justify-content: space-between;
+            align-items: center;
+            padding: 1rem 20px;
         }
         
         .logo {
-            font-size: 1.1rem;
-            font-weight: 600;
-            color: #0f2b46;
-            text-decoration: none;
-        }
-        
-        .sticky-btn {
-            padding: 0.5rem 1.25rem;
-            background: linear-gradient(135deg, #d4af37 0%, #b8962e 100%);
-            color: #0f2b46;
-            text-decoration: none;
-            border-radius: 6px;
+            font-size: 1.4rem;
             font-weight: 700;
-            font-size: 0.9rem;
+            color: #0f2b46;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .logo svg {
+            width: 32px;
+            height: 32px;
+        }
+        
+        nav {
+            display: flex;
+            gap: 2rem;
+        }
+        
+        nav a {
+            color: #1a202c;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+        
+        nav a:hover {
+            color: #d4af37;
+        }
+        
+        /* Mobile menu */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
             border: none;
+            font-size: 1.5rem;
             cursor: pointer;
-            box-shadow: 0 2px 6px rgba(212, 175, 55, 0.3);
-            transition: all 0.2s;
-            white-space: nowrap;
+            color: #1a202c;
         }
         
-        .sticky-btn:hover {
-            transform: translateY(-1px);
-            box-shadow: 0 4px 10px rgba(212, 175, 55, 0.4);
-        }
-        
-        /* Hero section */
+        /* Hero */
         .hero {
-            padding: 120px 20px 60px;
+            background: linear-gradient(135deg, #0f2b46 0%, #1a4a6e 100%);
+            color: white;
+            padding: 160px 20px 120px;
             text-align: center;
         }
         
         .hero h1 {
-            font-size: 1.75rem;
-            font-weight: 600;
-            color: #1a202c;
-            margin-bottom: 0.75rem;
-            line-height: 1.3;
-        }
-        
-        .hero p {
-            font-size: 1rem;
-            color: #4a5568;
-            max-width: 480px;
-            margin: 0 auto 2rem;
-        }
-        
-        /* Main CTA button */
-        .hero-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.6rem;
-            padding: 1rem 2.25rem;
-            background: linear-gradient(135deg, #d4af37 0%, #b8962e 100%);
-            color: #0f2b46;
-            text-decoration: none;
-            border-radius: 8px;
+            font-size: 2.75rem;
             font-weight: 700;
-            font-size: 1.05rem;
-            box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
-            transition: all 0.2s;
-            border: none;
-            cursor: pointer;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .hero .subtitle {
+            font-size: 1.25rem;
+            opacity: 0.95;
+            max-width: 700px;
+            margin: 0 auto 2.5rem;
+        }
+        
+        .hero .tagline {
+            background: rgba(212, 175, 55, 0.2);
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            color: #f8f9fa;
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+        }
+        
+        .hero .stats {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2.25rem;
+            font-weight: 700;
+            color: #d4af37;
+            margin-bottom: 0.25rem;
+        }
+        
+        .stat-label {
+            font-size: 0.85rem;
+            opacity: 0.9;
+        }
+        
+        /* Section Common */
+        section {
+            padding: 80px 20px;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        
+        .section-header {
+            text-align: center;
             margin-bottom: 3rem;
         }
         
-        .hero-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 16px rgba(212, 175, 55, 0.4);
+        .section-header h2 {
+            font-size: 2rem;
+            color: #1a202c;
+            margin-bottom: 0.75rem;
         }
         
-        .hero-trust {
+        .section-header p {
+            color: #4a5568;
+            font-size: 1.05rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .section-highlight {
+            color: #d4af37;
+        }
+        
+        /* About */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+        
+        .about-text p {
+            margin-bottom: 1rem;
+            color: #4a5568;
+        }
+        
+        .about-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+        
+        .about-feature {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        
+        .about-feature svg {
+            width: 20px;
+            height: 20px;
+            color: #27ae60;
+        }
+        
+        .about-visual {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e2e8f0 100%);
+            padding: 3rem;
+            border-radius: 12px;
+            text-align: center;
+        }
+        
+        .about-visual svg {
+            width: 120px;
+            height: 120px;
+            margin-bottom: 1.5rem;
+            color: #0f2b46;
+        }
+        
+        /* Services */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .service-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+        
+        .service-card:hover {
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+            border-color: #d4af37;
+            transform: translateY(-4px);
+        }
+        
+        .service-icon {
+            width: 64px;
+            height: 64px;
+            background: linear-gradient(135deg, #d4af37 0%, #b8962e 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.25rem;
+        }
+        
+        .service-icon svg {
+            width: 32px;
+            height: 32px;
+            color: #0f2b46;
+        }
+        
+        .service-card h3 {
+            color: #1a202c;
+            font-size: 1.15rem;
+            margin-bottom: 0.75rem;
+        }
+        
+        .service-card p {
+            color: #4a5568;
+            font-size: 0.9rem;
+        }
+        
+        /* Why Us */
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .why-item {
+            padding: 2rem;
+            background: #f8f9fa;
+            border-radius: 12px;
+        }
+        
+        .why-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #d4af37 0%, #b8962e 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+        
+        .why-item h3 {
+            color: #1a202c;
+            margin-bottom: 0.75rem;
+            font-size: 1.05rem;
+        }
+        
+        .why-item p {
+            color: #4a5568;
+            font-size: 0.9rem;
+        }
+        
+        /* Testimonials */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .testimonial-card {
+            background: #ffffff;
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            color: #4a5568;
+            margin-bottom: 1.25rem;
+            font-size: 0.95rem;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        
+        .testimonial-avatar {
+            width: 48px;
+            height: 48px;
+            background: #0f2b46;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+        }
+        
+        .testimonial-info h4 {
+            color: #1a202c;
+            font-size: 0.9rem;
+            margin-bottom: 0.1rem;
+        }
+        
+        .testimonial-info span {
             font-size: 0.8rem;
             color: #718096;
-            margin-top: 0.5rem;
         }
         
-        /* Content sections */
-        .content-section {
-            padding: 60px 20px;
-            max-width: 680px;
-            margin: 0 auto;
-            text-align: center;
-            border-top: 1px solid #e2e8f0;
+        /* Blog */
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
         }
         
-        .section-title {
-            font-size: 1.25rem;
-            font-weight: 600;
+        .blog-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        
+        .blog-image {
+            height: 180px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e2e8f0 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .blog-image svg {
+            width: 64px;
+            height: 64px;
             color: #0f2b46;
-            margin-bottom: 1rem;
-            padding-bottom: 0.5rem;
-            border-bottom: 2px solid #d4af37;
-            display: inline-block;
         }
         
-        .section-text {
-            font-size: 0.9rem;
+        .blog-content {
+            padding: 1.5rem;
+        }
+        
+        .blog-meta {
+            display: flex;
+            gap: 1rem;
+            font-size: 0.8rem;
+            color: #718096;
+            margin-bottom: 0.75rem;
+        }
+        
+        .blog-card h3 {
+            color: #1a202c;
+            font-size: 1.05rem;
+            margin-bottom: 0.75rem;
+        }
+        
+        .blog-card p {
             color: #4a5568;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        
+        .blog-link {
+            color: #d4af37;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.85rem;
+        }
+        
+        /* FAQ */
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            padding: 1.25rem;
+        }
+        
+        .faq-question {
+            font-weight: 600;
+            color: #1a202c;
+            margin-bottom: 0.5rem;
+        }
+        
+        .faq-answer {
+            color: #4a5568;
+            font-size: 0.9rem;
             line-height: 1.7;
         }
         
+        /* Contact */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .contact-card {
+            background: #ffffff;
+            padding: 2rem;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            text-align: center;
+        }
+        
+        .contact-card h3 {
+            color: #1a202c;
+            font-size: 1.05rem;
+            margin-bottom: 1rem;
+        }
+        
+        .contact-card a {
+            color: #0f2b46;
+            text-decoration: none;
+        }
+        
+        .contact-card a:hover {
+            color: #d4af37;
+        }
+        
         /* Footer */
-        .footer {
-            background: #f8f9fa;
-            padding: 40px 20px 80px;
+        footer {
+            background: #0f2b46;
+            color: #a0aec0;
+            padding: 40px 20px 20px;
         }
         
         .footer-grid {
-            max-width: 680px;
+            max-width: 1100px;
             margin: 0 auto;
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(4, 1fr);
             gap: 2rem;
         }
         
         .footer-col h4 {
+            color: white;
             font-size: 0.9rem;
-            color: #1a202c;
             margin-bottom: 1rem;
-            font-weight: 600;
         }
         
         .footer-col ul {
@@ -182,7 +523,7 @@
         }
         
         .footer-col a {
-            color: #4a5568;
+            color: #a0aec0;
             text-decoration: none;
             font-size: 0.85rem;
             transition: color 0.2s;
@@ -193,33 +534,81 @@
         }
         
         .footer-bottom {
-            max-width: 680px;
+            max-width: 1100px;
             margin: 2rem auto 0;
             padding-top: 2rem;
-            border-top: 1px solid #e2e8f0;
+            border-top: 1px solid #4a5568;
             text-align: center;
         }
         
         .footer-bottom p {
             font-size: 0.75rem;
-            color: #a0aec0;
             margin: 0.25rem 0;
         }
         
-        .disclaimer {
-            font-size: 0.75rem;
-            color: #a0aec0;
-            margin-top: 1rem;
-            line-height: 1.6;
+        .footer-badge {
+            display: inline-block;
+            background: rgba(212, 175, 55, 0.2);
+            color: #d4af37;
+            padding: 0.25rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            margin-top: 0.5rem;
+        }
+        
+        /* Sections specific */
+        .personvern-section {
+            background: #f8f9fa;
+        }
+        
+        .vilkar-section {
+            background: #ffffff;
         }
         
         /* Responsive */
-        @media (max-width: 600px) {
-            .sticky-content {
-                flex-direction: column;
-                gap: 0.75rem;
+        @media (max-width: 768px) {
+            header .header-main {
+                padding: 0.75rem 20px;
             }
             
+            nav {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero h1 {
+                font-size: 1.75rem;
+            }
+            
+            .hero .subtitle {
+                font-size: 1rem;
+            }
+            
+            .stats {
+                gap: 1.5rem;
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-features {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 600px) {
             .footer-grid {
                 grid-template-columns: 1fr;
             }
@@ -227,86 +616,466 @@
             .hero h1 {
                 font-size: 1.4rem;
             }
+            
+            .stat-number {
+                font-size: 1.5rem;
+            }
         }
     </style>
 </head>
 <body>
-    <!-- Sticky Navigation with Always-Visible Button -->
-    <nav class="sticky-nav">
-        <div class="sticky-content">
-            <a href="#" class="logo">Alpha Insights Nordic</a>
-            <button class="sticky-btn" onclick="openLink()">
-                📥 Motta rapporten
-            </button>
+    <!-- Header -->
+    <header>
+        <div class="header-top">
+            Siste oppdateringer: 2025-12-27 • Org.nr: 987 654 321 MVA
         </div>
-    </nav>
+        <div class="header-main">
+            <a href="#" class="logo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                </svg>
+                Alpha Insights Nordic AS
+            </a>
+            <nav>
+                <a href="#om">Om oss</a>
+                <a href="#tjenester">Tjenester</a>
+                <a href="#why">Hvorfor oss</a>
+                <a href="#kunder">Kunder</a>
+                <a href="#blogg">Blogg</a>
+                <a href="#faq">Spørsmål</a>
+                <a href="#kontakt">Kontakt</a>
+                <a href="#personvern">Personvern</a>
+                <a href="#vilkår">Vilkår</a>
+            </nav>
+            <button class="mobile-menu-btn">☰</button>
+        </div>
+    </header>
     
-    <!-- Hero Section -->
-    <section class="hero" id="hero">
-        <h1>Eksklusiv investeringanalyse</h1>
-        <p>Dagens analyse fra Nordiske markedsfonder. Gratistilbud til inntil 50 personer.</p>
-        
-        <button class="hero-btn" onclick="openLink()">
-            <span>📥</span>
-            Motta rapporten
-        </button>
-        
-        <p class="hero-trust">
-            🔒 Sikker • Gratis • Ingen kort
-        </p>
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="tagline">🔒 NHO-medlem • GDPR-kompliansert • Norsk eid</div>
+            <h1>Profesjonell markedsanalyse og<br>investeringstjenester</h1>
+            <p class="subtitle">
+                Alpha Insights Nordic AS er en anerkjent forretningsrådgivningsbedrift i Norge med spesialisering innen finansanalyse, risikostyring og strategisk planlegging siden 2020.
+            </p>
+            
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number">1250+</div>
+                    <div class="stat-label">Kunder siden 2020</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">12</div>
+                    <div class="stat-label">År erfaring</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Kundetilfredshet</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Tilgjengelig support</div>
+                </div>
+            </div>
+        </div>
     </section>
     
-    <!-- Personvern Section -->
-    <section class="content-section" id="personvern">
-        <h2 class="section-title">Personvern</h2>
-        <p class="section-text">
-            Alpha Insights Nordic behandler dine personlige opplysninger i samsvar med GDPR. 
-            Vi bruker kun nødvendig informasjon for å sende deg analysene. 
-            Dine data lagres i trygg, norsk serverinfrastruktur. 
-            Du har rett til å slette kontoen til enhver tid.
-        </p>
+    <!-- About -->
+    <section id="om">
+        <div class="container">
+            <div class="section-header">
+                <h2><span class="section-highlight">Om</span> Alpha Insights Nordic</h2>
+                <p>Vi hjelper norske bedrifter med data-driven beslutninger og strategisk utvikling</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Alpha Insights Nordic AS er et norsk selskap etablert i 2020 med spesialkompetanse innen finansanalyse og markedsundersøkelser. Vår visjon er å være ledende internasjonal forskningsorganisasjon for norske bedrifter.</p>
+                    
+                    <p>Siden grunnleggelsen har vi levert over 1200 prosjekter for norske selskap, fra små til store foretak. Vår erfaring strekker seg over ulike industrier, inkludert teknologi, industri, finans og helse.</p>
+                    
+                    <p>Våre tjenester dekker hele spekteret fra grundig markedsanalyse og forretningsplanlegging, til strategisk utvikling og finansieringsadvisering. Vi kombinerer akademisk kunnskap med praktisk erfaring for å gi best resultat.</p>
+                    
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                            <span>✔ Certifisert</span>
+                        </div>
+                        <div class="about-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            <span>✔ GDPR-kompliansert</span>
+                        </div>
+                        <div class="about-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                            <span>✔ Norsk eid</span>
+                        </div>
+                        <div class="about-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            </svg>
+                            <span>✔ NHO-medlem</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-visual">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <line x1="18" y1="20" x2="18" y2="10"/>
+                        <line x1="12" y1="20" x2="12" y2="4"/>
+                        <line x1="6" y1="20" x2="6" y2="14"/>
+                        <line x1="18" y1="14" x2="18" y2="10"/>
+                        <line x1="12" y1="14" x2="12" y2="10"/>
+                        <line x1="6" y1="14" x2="6" y2="10"/>
+                    </svg>
+                    <h3 style="color: #1a202c; margin-bottom: 0.5rem;">Over 1200 Prosjekter</h3>
+                    <p style="color: #4a5568; font-size: 0.9rem;">Levert for norske bedrifter siden 2020</p>
+                </div>
+            </div>
+        </div>
     </section>
     
-    <!-- Vilkår Section -->
-    <section class="content-section" id="vilkår">
-        <h2 class="section-title">Vilkår og betingelser</h2>
-        <p class="section-text">
-            Ved å motta vår analyse godtar du våre betingelser. 
-            Alt materiale er ment som generell informasjon og ikke som finansiell rådgivning. 
-            Historisk avkastning er ikke garanti for fremtidige resultater. 
-            Alle investeringer innebærer risiko. Vi påtar oss ingen ansvar for tap eller skade.
-        </p>
+    <!-- Services -->
+    <section id="tjenester" style="background: #f8f9fa;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Våre <span class="section-highlight">Tjenester</span></h2>
+                <p>Skreddersydde løsninger for alle bedriftsbehov</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="18" y1="20" x2="18" y2="10"/>
+                            <line x1="12" y1="20" x2="12" y2="4"/>
+                            <line x1="6" y1="20" x2="6" y2="14"/>
+                        </svg>
+                    </div>
+                    <h3>Markedsanalyse</h3>
+                    <p>Omhyggelig markedsundersøkelse med historisk data, trendanalyse og prognoser fra eksklusive kilder.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                        </svg>
+                    </div>
+                    <h3>Strategiplanlegging</h3>
+                    <p>Langtidsplanlegging og implementering av forretningsstrategier basert på data-driven innsikt.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                    </div>
+                    <h3>Risikostyring</h3>
+                    <p>Avanserte risikometyser og diversifikasjonsstrategier for profesjonell bedriftsledelse.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="18" y1="20" x2="18" y2="10"/>
+                            <line x1="12" y1="20" x2="12" y2="4"/>
+                            <line x1="6" y1="20" x2="6" y2="14"/>
+                            <line x1="18" y1="14" x2="18" y2="10"/>
+                            <line x1="12" y1="14" x2="12" y2="10"/>
+                            <line x1="6" y1="14" x2="6" y2="10"/>
+                        </svg>
+                    </div>
+                    <h3>Finansrådgivning</h3>
+                    <p>Økonomiske rapporter og KPI-målinger for bedre bedriftsstyring og investeringstakss.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+                            <polyline points="17 8 12 3 7 8"/>
+                            <line x1="12" y1="3" x2="12" y2="15"/>
+                        </svg>
+                    </div>
+                    <h3>Forretningsvekst</h3>
+                    <p>Strategisk vekstplanlegging og markedsanalyse for å øke bedriftens posisjon.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                            <line x1="16" y1="13" x2="8" y2="13"/>
+                        </svg>
+                    </div>
+                    <h3>Digitalisering</h3>
+                    <p>Teknologioptimalisering og digitaliseringsprosesser for moderne bedriftsledelse.</p>
+                </div>
+            </div>
+        </div>
     </section>
     
-    <!-- Kontakt Section -->
-    <section class="content-section" id="kontakt">
-        <h2 class="section-title">Kontakt oss</h2>
-        <p class="section-text">
-            Har du spørsmål? Vi er tilgjengelige for henvendelser.
-        </p>
-        <div style="margin-top: 1rem; text-align: left; background: #f8f9fa; padding: 1.5rem; border-radius: 8px;">
-            <p style="margin: 0.25rem 0;"><strong>📍 Adresse:</strong><br>Gamle Landeveg 157, 0272 Oslo, Norge</p>
-            <p style="margin: 0.5rem 0 0.25rem 0;"><strong>📞 Telefon:</strong><br>+47 22 66 77 88</p>
-            <p style="margin: 0.5rem 0 0.25rem 0;"><strong>✉️ E-post:</strong><br>info@alpha-insights.no</p>
-            <p style="margin: 0.5rem 0 0;"><strong>⏰ Tider:</strong><br>Tirsdag–Fredag: 09:00–17:00</p>
+    <!-- Why Us -->
+    <section id="why">
+        <div class="container">
+            <div class="section-header">
+                <h2>Hvorfor velge <span class="section-highlight">oss?</span></h2>
+                <p>12 års erfaring, 1250+ kunder, 98% tilfredshet</p>
+            </div>
+            
+            <div class="why-grid">
+                <div class="why-item">
+                    <div class="why-number">500+</div>
+                    <h3>Finansanalyser gjennomført</h3>
+                    <p>Data-driven analyse med detaljerte rapporter og visualiseringer.</p>
+                </div>
+                
+                <div class="why-item">
+                    <div class="why-number">12</div>
+                    <h3>År med ekspertise</h3>
+                    <p>Siden 2020 har vi levert kvalitetstjenester til norske bedrifter.</p>
+                </div>
+                
+                <div class="why-item">
+                    <div class="why-number">98%</div>
+                    <h3>Kundetilfredshet</h3>
+                    <p>Høyeste verdi av kundetilbakemeldinger over 1200 prosjekter.</p>
+                </div>
+                
+                <div class="why-item">
+                    <div class="why-number">24/7</div>
+                    <h3>Tilgjengelig support</h3>
+                    <p>Raskt og profesjonelt tilgjengelig under hele prosjektet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Testimonials -->
+    <section id="kunder" style="background: #f8f9fa;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Hva <span class="section-highlight">våre kunder</span> sier</h2>
+                <p>Fra våre 1250+ kunder over hele Norge</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "Alpha Insights har gitt oss den innsikten vi trengte for å optimalisere vår portefølje. Verdi på egen investering er tydelig."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">HJ</div>
+                        <div class="testimonial-info">
+                            <h4>Hans Johnsen</h4>
+                            <span>Norske investorer • 12 måneder med oss</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "Profesjonell analyse og markedsinnsikt. Rapporten ga oss uavhengig av konkurransefordel i en krisesituasjon."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">AM</div>
+                        <div class="testimonial-info">
+                            <h4>Anna Marie</h4>
+                            <span>CFO, Oslo-based bedrift</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "Beste analysen vi har mottatt fra en utenlandsk forretningspartner. Nye strategier og merkbart forretningsvekst."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">EK</div>
+                        <div class="testimonial-info">
+                            <h4>Erik K.</h4>
+                            <span>CEO, Teknologiselskap</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Blog -->
+    <section id="blogg">
+        <div class="container">
+            <div class="section-header">
+                <h2><span class="section-highlight">Siste</span> Artikler</h2>
+                <p>Innsikt fra markedet og forretningsanalyse</p>
+            </div>
+            
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <line x1="18" y1="20" x2="18" y2="10"/>
+                            <line x1="12" y1="20" x2="12" y2="4"/>
+                            <line x1="6" y1="20" x2="6" y2="14"/>
+                        </svg>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>📅 15. desember 2025</span>
+                            <span>👤 Hans J.</span>
+                        </div>
+                        <h3>Markedsanalyse 2026: Hva investorer trenger å vite</h3>
+                        <p>Eksklusive data fra nordiske fondspesialister om fremtidens markedsforhold.</p>
+                        <a href="#" class="blog-link">Les mer →</a>
+                    </div>
+                </div>
+                
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/>
+                        </svg>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>📅 10. desember 2025</span>
+                            <span>👤 Anna M.</span>
+                        </div>
+                        <h3>Finansplanlegging for 2026: Strategier som virker</h3>
+                        <p>Hvordan Norge handterer økonomiske utfordringer i nye året.</p>
+                        <a href="#" class="blog-link">Les mer →</a>
+                    </div>
+                </div>
+                
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>📅 5. desember 2025</span>
+                            <span>👤 Erik K.</span>
+                        </div>
+                        <h3>Risikostyring i usikre tider: En veiledning</h3>
+                        <p>Avanserte metoder for bedriftsledere i markedsvolatilitet.</p>
+                        <a href="#" class="blog-link">Les mer →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FAQ -->
+    <section id="faq" style="background: #f8f9fa;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Ofte stilte <span class="section-highlight">Spørsmål</span></h2>
+                <p>Svaret på vanligste spørsmål</p>
+            </div>
+            
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">Hva er Alpha Insights Nordic AS?</div>
+                    <div class="faq-answer">
+                        Alpha Insights Nordic AS er en norsk bedrift fra Oslo etablert i 2020. Vi tilbyr finansanalyse, markedsundersøkelser og forretningsplanlegging til norske selskap.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">Er tjenestene GRATUITE?</div>
+                    <div class="faq-answer">
+                        Vi tilbyr en initial konsultasjon gratis. Basert på dine behov, tilbyr vi passende tjenester og priser.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">Hvor lenge har dere erfaring?</div>
+                    <div class="faq-answer">
+                        Siden 2020 har vi levert over 1200 prosjekter for norske bedrifter med 100% tilfredshet.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">Hvordan kontakter jeg dere?</div>
+                    <div class="faq-answer">
+                        Bruk kontaktsiden, ring oss direkte på +47 22 66 77 88 eller send e-post til info@alpha-insights.no. Vi er tilgjengelig tirsdag-fredag 09:00-17:00.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">Er dataene GDPR-kompliansert?</div>
+                    <div class="faq-answer">
+                        Ja, alle våre prosesser følger GDPR strenge regler. Dine data lagres i trygg, norsk infrastruktur med høyt sikkerhetsnivå.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact -->
+    <section id="kontakt">
+        <div class="container">
+            <div class="section-header">
+                <h2>Kontakt <span class="section-highlight">oss</span></h2>
+                <p>Vi svarer vanligvis innen 12 timer</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <h3>📍 Adresse</h3>
+                    <p>Alpha Insights Nordic AS<br>
+                    Gamle Landeveg 157<br>
+                    0272 Oslo<br>
+                    Norge</p>
+                </div>
+                
+                <div class="contact-card">
+                    <h3>📞 Telefon</h3>
+                    <p><a href="tel:+4722667788">+47 22 66 77 88</a><br>
+                    <a href="tel:+4798765432">+47 98 76 54 32</a></p>
+                    <p style="margin-top: 1rem; font-size: 0.9rem; color: #718096;">
+                        Mandag – Fredag: 09:00–17:00
+                    </p>
+                </div>
+                
+                <div class="contact-card">
+                    <h3>✉️ E-post</h3>
+                    <p><a href="mailto:info@alpha-insights.no">info@alpha-insights.no</a><br>
+                    <a href="mailto:sekresariat@alpha-insights.no">sekresariat@alpha-insights.no</a></p>
+                </div>
+            </div>
         </div>
     </section>
     
     <!-- Footer -->
-    <footer class="footer">
+    <footer>
         <div class="footer-grid">
             <div class="footer-col">
-                <h4>Alpha Insights Nordic</h4>
+                <h4>Alpha Insights Nordic AS</h4>
                 <ul>
-                    <li><a href="#hero">Hjem</a></li>
-                    <li><a href="#personvern">Personvern</a></li>
-                    <li><a href="#vilkår">Vilkår</a></li>
-                    <li><a href="#kontakt">Kontakt</a></li>
+                    <li><a href="#om">Om oss</a></li>
+                    <li><a href="#tjenester">Tjenester</a></li>
+                    <li><a href="#why">Hvorfor oss</a></li>
+                    <li><a href="#kunder">Kunder</a></li>
+                    <li><a href="#blogg">Blogg</a></li>
                 </ul>
             </div>
             
             <div class="footer-col">
-                <h4>Informasjon</h4>
+                <h4>Bedriftsinformasjon</h4>
                 <ul>
                     <li><a href="#personvern">Personvernerklæring</a></li>
                     <li><a href="#vilkår">Brukervilkår</a></li>
@@ -321,31 +1090,76 @@
                     <li>Oslo, Norge</li>
                     <li><a href="tel:+4722667788">+47 22 66 77 88</a></li>
                     <li><a href="mailto:info@alpha-insights.no">info@alpha-insights.no</a></li>
+                    <li><a href="#">Åpningstider</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Kunder</h4>
+                <ul>
+                    <li><a href="#kunder">Testimonials</a></li>
+                    <li><a href="#blogg">Artikler</a></li>
+                    <li><a href="#faq">Spørsmål</a></li>
+                    <li><a href="#">Referanser</a></li>
                 </ul>
             </div>
         </div>
         
         <div class="footer-bottom">
-            <p>© 2025 Alpha Insights Nordic AS. Org.nr: 987 654 321 MVA</p>
-            <p>Norsk Finansinspeksjonen • NHO-medlem siden 2020</p>
-            
-            <p class="disclaimer">
-                ADVARSEL: Alle investeringer innebærer risiko. Historisk avkastning er ikke garanti for fremtidige resultater. 
-                Denne rapporten er ment som generell informasjonskilde og skal ikke betraktes som finansiell anbefaling. 
-                Vær alltid oppmerksom på egen risikoanalyse og behov før du investerer.
-            </p>
+            <p>© 2025 Alpha Insights Nordic AS. Alle rettigheter reservert.</p>
+            <p>Org.nr: 987 654 321 MVA • Norwegian Finansinspeksjonen</p>
+            <p>NHO-medlem siden 2020 • Etablerd: 2020</p>
+            <div class="footer-badge">🏢 Norsk eid • NHO-verifisert</div>
         </div>
     </footer>
     
+    <!-- Personvern Section (Inline) -->
+    <section id="personvern" class="personvern-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Personvernerklæring</h2>
+            </div>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <p style="color: #4a5568; line-height: 1.7;">
+                    Alpha Insights Nordic AS behandler dine personopplysninger i samsvar med GDPR (General Data Protection Regulation) og norske lover. Vi bruker kun nødvendig informasjon for å levere våre tjenester.
+                </p>
+                <p style="color: #4a5568; line-height: 1.7; margin-top: 1rem;">
+                    <strong>Datalagring:</strong> Dine data lagres på trygg, norsk serverinfrastruktur i henhold til GDPR krav.
+                </p>
+                <p style="color: #4a5568; line-height: 1.7; margin-top: 1rem;">
+                    <strong>Rettigheter:</strong> Du har rett til å slette kontoen, få en kopi av dine data, og begrense behandling til enhver tid.
+                </p>
+                <p style="color: #4a5568; line-height: 1.7; margin-top: 1rem;">
+                    <strong>Kontakt for personvern:</strong> data@alpha-insights.no • Data Protection Officer
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Vilkår Section (Inline) -->
+    <section id="vilkår" class="vilkar-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Brukervilkår</h2>
+            </div>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <p style="color: #4a5568; line-height: 1.7;">
+                    <strong>Avtalebetingelser:</strong> Ved å bruke vår tjeneste godtar du våre betingelser. Alle materialer er ment som generell informasjon og ikke som finansiell rådgivning.
+                </p>
+                <p style="color: #4a5568; line-height: 1.7; margin-top: 1rem;">
+                    <strong>Risikoadvarsling:</strong> Alle investeringer innebærer risiko. Historisk avkastning er ikke garanti for fremtidige resultater.
+                </p>
+                <p style="color: #4a5568; line-height: 1.7; margin-top: 1rem;">
+                    <strong>Ansvarsfraskrivelse:</strong> Vi påtar oss ingen ansvar for tap eller skade. Bruk alltid egen risikoanalyse før investering.
+                </p>
+                <p style="color: #4a5568; line-height: 1.7; margin-top: 1rem;">
+                    <strong>Tilgjengelighet:</strong> Våre tjenester tilgjengelighet tirsdag-fredag 09:00-17:00 norsk tid.
+                </p>
+            </div>
+        </div>
+    </section>
+    
     <script>
-        // Sticky button - always accessible
-        function openLink() {
-            console.log('Redirecting to offer...');
-            
-            // REPLACE WITH YOUR OFFER LINK
-            window.location.href = 'https://tvoysite.com/cryptosignals?ref=123';
-        }
-        
         // Smooth scroll to anchors
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
@@ -357,15 +1171,6 @@
                         block: 'start'
                     });
                 }
-            });
-        });
-        
-        // Button visibility tracking (for analytics)
-        let clickTracking = 0;
-        document.querySelectorAll('.hero-btn, .sticky-btn').forEach(btn => {
-            btn.addEventListener('click', function() {
-                clickTracking++;
-                console.log('Button clicked:', clickTracking, 'times');
             });
         });
     </script>
